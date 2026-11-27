@@ -1,0 +1,114 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+body {
+  background-color: pink;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+  margin: 0;
+  padding: 20px;
+}
+
+.pagina {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+h1 {
+  color: green;
+  font-weight: bold;
+  font-family: 'Press Start 2P', 'Courier New', monospace;
+  font-size: 32px;
+  margin: 0 0 10px 0;
+}
+
+.intro {
+  text-align: justify;
+  margin: 10px 20px;
+}
+
+a {
+  color: #1a73c8;
+  text-decoration: none;
+}
+
+/* Menú */
+.menu {
+  background-color: white;
+  border-radius: 12px;
+  width: 60%;
+  margin: 20px auto;
+  padding: 12px 0;
+  text-align: center;
+}
+
+.menu a {
+  margin: 0 15px;
+}
+
+/* Apartados */
+section {
+  background-color: #e8869b;
+  border: 4px solid #b8325a;
+  border-radius: 6px;
+  padding: 0 0 10px 0;
+  margin-bottom: 15px;
+  overflow: hidden;
+}
+
+section h2 {
+  background-color: #c65a7c;
+  color: white;
+  font-variant: small-caps;
+  font-size: 18px;
+  margin: 0 0 10px 0;
+  padding: 6px 10px;
+}
+
+section p {
+  text-align: justify;
+  margin: 8px 12px;
+}
+
+.rojo {
+  color: red;
+}
+
+.subr {
+  color: #222;
+  border-bottom: 2px solid green;
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+em {
+  font-variant: small-caps;
+  font-family: 'Times New Roman', serif;
+}
+
+/* Imágenes */
+section img {
+  width: 150px;
+  border: 3px solid #b8325a;
+  margin: 0 10px 10px 10px;
+}
+
+.der { float: right; }
+.izq { float: left; }
+
+/* Flecha de volver al inicio */
+.flecha {
+  display: inline-block;
+  background-color: white;
+  color: #1a73c8;
+  font-size: 24px;
+  width: 36px;
+  height: 36px;
+  line-height: 36px;
+  text-align: center;
+  border-radius: 10px;
+  margin: 5px 12px;
+}
+
+.modif {
+  text-align: right;
+  font-size: 10px;
+}
